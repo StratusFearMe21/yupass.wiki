@@ -22,4 +22,4 @@ gpg --gen-key
 yupass init <GPG Key>
 ```
 
-This is the easiest way to set up, but not the safest or the most secure, so from here I'll show you the best way to setup for each situation you might find yourself in.
+This is the easiest way to set up, but not the safest or the most secure, so on the next page I'll show you the best way to set up YuPass
