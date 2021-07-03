@@ -157,11 +157,11 @@ sudo cryptsetup close cryptVHD
 
 Now we can actually create our password database.
 
-1. Install yupass
+1. Install yupass (use `make install` not `sudo make install`)
 ```bash
 git clone https://github.com/StratusFearMe21/yupass.git
 cd yupass/
-sudo make install
+make install
 ```
 
 2. Run the init command
