@@ -1,6 +1,6 @@
 # Best way to set up YuPass
 
-This is the best way to set up YuPass, but it may be a little out there for a lot of people. If you use this method, you will be able to use multiple outs to keep your passwords safe. So that if you lose one of your YubiKeys, you can create and format a new YubiKey easily. (This ethod requires two YubiKeys)
+This is the best way to set up YuPass, but it may be a little out there for a lot of people. If you use this method, you will be able to use multiple outs to keep your passwords safe. So that if you lose one of your YubiKeys, you can create and format a new YubiKey easily. (This method requires two YubiKeys)
 
 ## Generate a GPG key
 
